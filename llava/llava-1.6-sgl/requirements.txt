@@ -4,7 +4,7 @@ tqdm==4.66.2
 aiohttp==3.9.3
 psutil==5.9.4
 rpyc==5.3.1
-torch==2.1.2
+torch==2.13.0
 vllm==0.3.0
 zmq==0.0.0
 interegular==0.3.3
